@@ -1,0 +1,5 @@
+Archivo	Linea	Antes_hex	Despues_hex	Nota
+LDA-4A	1410	d6200f462c13	d6200f422c13	LOCATE 70->66: "(En 1975," no pegado al borde derecho
+LDA-4A	1410	d6200f462c14	d6200f422c14	LOCATE 70->66: "se halló una" (12 col) cabe sin saltar a la columna 0
+LDA-4A	1410	d6200f462c15	d6200f422c15	LOCATE 70->66: "supernova)" deja margen derecho
+LDA-2B	1630	d6200f0a2c0f0a	d6200f052c0f0a	LOCATE 10->5: texto de 29 col centrado en WIDTH 40
