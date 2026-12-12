@@ -83,7 +83,7 @@ python3 reinyectar.py YSL.d88 --test
 ```
 
 `traduccion.tsv` **no contiene el texto original**, sino una huella (`Hash`) de cada cadena: las herramientas leen
-el texto de tu `YSL.d88`. El flujo de trabajo completo está en [`docs/GUIA.md`](docs/GUIA.md).
+el texto de tu `YSL.d88`.
 
 ## Contenido del repositorio
 
@@ -94,7 +94,6 @@ el texto de tu `YSL.d88`. El flujo de trabajo completo está en [`docs/GUIA.md`]
 | `herramientas/inventario.py`, `reinyectar.py`, `entrada.py` | Lectura del disco y las cadenas; reinyección del texto e IPS; lógica de entrada y contraseñas |
 | `herramientas/*.tsv` | Datos de la traducción (`traduccion`, `diccionarios`, `claves`, `parches`); formato en [`docs/MANIFEST.md`](docs/MANIFEST.md) §5 |
 | [`docs/MANIFEST.md`](docs/MANIFEST.md) | Datos técnicos: ficha del juego, hashes, codificación, decisiones |
-| [`docs/GUIA.md`](docs/GUIA.md) | Guía de trabajo para traductores (borrador) |
 | [`docs/GUIA_JUEGO.md`](docs/GUIA_JUEGO.md) | Solución del juego (spoilers) |
 | [`LICENSE`](LICENSE) | Licencia MIT |
 
