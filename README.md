@@ -17,6 +17,11 @@ también en [VNDB](https://vndb.org/v9537).
 - Probado en el emulador **QUASI88**. Si ves texto cortado, desbordado o una contraseña que no funciona,
   abre un *issue* indicando el programa y la pantalla.
 
+<img width="640" height="400" alt="YSL_es0000" src="https://github.com/user-attachments/assets/a193e65f-c1f8-45be-a5e9-3eaa569fdb9e" />
+<img width="640" height="400" alt="YSL_es0001" src="https://github.com/user-attachments/assets/74ff961e-762f-475b-8e6e-072309736c1c" />
+<img width="640" height="400" alt="YSL_es0002" src="https://github.com/user-attachments/assets/697907a5-c20b-4604-9c6b-5145bcccd7cb" />
+<img width="640" height="400" alt="YSL_es0003" src="https://github.com/user-attachments/assets/e7410742-1f06-4f4d-b593-24cf085a450d" />
+
 ## Cómo usarlo
 
 Necesitas Python **3.7 o superior** (solo biblioteca estándar) y tu `YSL.d88` **original, sin modificar**
